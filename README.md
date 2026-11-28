@@ -13,10 +13,6 @@ Refreshing a web page wipes every JavaScript variable. This session shows how to
 - [Skills Practiced](#skills-practiced)
 - [Repository Structure](#repository-structure)
 - [Getting Started](#getting-started)
-- [Session Path](#session-path)
-- [Assignment #5](#assignment-5)
-- [Resources](#resources)
-
 ---
 
 ## Skills Practiced
@@ -73,23 +69,3 @@ code .
 | 4 | **Live Mini-Task** | [`Mini-Task/`](Mini-Task/) |
 | 5 | JSON to SQL mapping | [`04-json-to-sql.sql`](Code%20Examples/04-json-to-sql.sql) |
 | 6 | Capstone schema template | [`05-schema-template.sql`](Code%20Examples/05-schema-template.sql) |
-
-## Assignment #5
-
-**Persistent LocalStorage Data Manager** — implement the 7 functions in `js/storageManager.js`.
-
-| Item | Detail |
-| --- | --- |
-| Deadline | Thursday, 11:59 PM EET |
-| Deliverable | Feature-branch pull request + 1 peer code review |
-| Squad task | PR on `feature/database-schema` adding `database/schema.sql` |
-
-See the Assignment #5 student guide for the full requirements.
-
-## Resources
-
-- [MDN – `Window.localStorage`](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage)
-- [MDN – `JSON`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON)
-- [JavaScript.info – localStorage & sessionStorage](https://javascript.info/localstorage)
-- [JavaScript.info – Error handling with `try...catch`](https://javascript.info/try-catch)
-- [Chrome DevTools – View and edit localStorage](https://developer.chrome.com/docs/devtools/storage/localstorage)
